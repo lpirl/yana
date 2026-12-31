@@ -91,6 +91,9 @@ class AbstractBaseSubCommand(AbstractBasePlugin):
     CLI sub command this plugin will be assigned to.
     """
 
+    sub_command_aliases = ()
+    """Additional names accepted for this sub command."""
+
     sub_command_help = None
     """
     Short description of sub command.

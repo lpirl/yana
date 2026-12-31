@@ -9,17 +9,17 @@ yana --help
 
   usage: yana.py [-h] [-d] [-v] [--tag-regex TAG_REGEX] [-n]
                  [--note-regex NOTE_REGEX]
-                 {edit,list,show,tags} ...
+                 {edit,list,show,cat,tags} ...
   
   Yet Another Notes App - this one builds on what will persist (plaint text
   files and a file system).
   
   positional arguments:
-    {edit,list,show,tags}
+    {edit,list,show,cat,tags}
                           sub command
       edit                edit notes
       list                lists notes
-      show                show notes
+      show (cat)          show notes
       tags                show used tags for notes
   
   optional arguments:

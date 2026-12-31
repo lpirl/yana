@@ -16,6 +16,7 @@ class ShowSubCommand(AbstractBaseSubCommand):
     """
 
     sub_command = "show"
+    sub_command_aliases = ("cat",)
     sub_command_help = "show notes"
 
     def invoke_on_note(self, args, note):

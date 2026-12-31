@@ -110,7 +110,9 @@ class Cli(object):
             logging.debug("initializing sub command: %s", cls.__name__)
 
             sub_parser = sub_parsers.add_parser(cls.sub_command,
+                                                aliases=cls.sub_command_aliases,
                                                 help=cls.sub_command_help)
+            sub_parser.set_defaults(subcommand=cls.sub_command)
             sub_command = cls()
             sub_command.set_up(sub_parser)
             self.sub_commands[cls.sub_command] = sub_command
